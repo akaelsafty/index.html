@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Pyramid</title>
+
+<style>
+body {
+  margin:0;
+  background:#000;
+  color:#FFD700;
+  font-family:Arial;
+  text-align:center;
+}
+
+.title {
+  font-size:30px;
+  margin-top:20px;
+}
+
+.balance {
+  font-size:22px;
+  margin:10px;
+}
+
+.tap-btn {
+  margin-top:50px;
+  width:200px;
+  height:200px;
+  background:linear-gradient(45deg,#FFD700,#ff9900);
+  border-radius:50%;
+  border:none;
+  font-size:25px;
+  font-weight:bold;
+  color:#000;
+}
+
+.menu {
+  position:fixed;
+  bottom:0;
+  width:100%;
+  background:#111;
+  display:flex;
+  justify-content:space-around;
+  padding:10px;
+}
+
+.menu button {
+  background:none;
+  border:none;
+  color:#FFD700;
+  font-size:16px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="title">GOLDEN PYRAMID</div>
+
+<div class="balance" id="balance">0 GPYR</div>
+
+<button class="tap-btn" onclick="tap()">TAP</button>
+
+<div class="menu">
+  <button onclick="show('home')">Home</button>
+  <button onclick="show('tasks')">Tasks</button>
+  <button onclick="show('invite')">Invite</button>
+</div>
+
+<script>
+let balance = 0;
+
+function tap(){
+  balance += 1;
+  document.getElementById("balance").innerText = balance + " GPYR";
+}
+
+function show(page){
+  alert(page + " coming soon");
+}
+</script>
+
+</body>
+</html>
